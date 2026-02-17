@@ -1,0 +1,1 @@
+[2026-02-17] US-001 complete: Created hello-pipeline.js (shebang, greeting, exit 0) and hello-pipeline.test.js (node:test, verifies stdout and exit code). Tests passed. Committed as feat: US-001 - Create hello-pipeline.js CLI script.
