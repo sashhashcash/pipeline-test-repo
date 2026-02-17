@@ -1,0 +1,14 @@
+{
+  "name": "openclaw-pipeline-test",
+  "version": "1.0.0",
+  "description": "OpenClaw pipeline validation test project",
+  "main": "hello-pipeline.js",
+  "scripts": {
+    "build": "echo 'No build step required for this project'",
+    "test": "node --test",
+    "start": "node hello-pipeline.js"
+  },
+  "keywords": ["openclaw", "pipeline", "test"],
+  "author": "OpenClaw",
+  "license": "MIT"
+}
